@@ -294,14 +294,14 @@ main{position:relative;z-index:2}
   font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#a48fc8;
 }
 .envelope.open .env-flap{transform:rotateX(180deg)}
-.envelope.open .env-letter{transform:translateY(-26px)}
+.envelope.open .env-letter{transform:translateY(-16px);opacity:0;transition:transform .7s cubic-bezier(.2,.7,.2,1), opacity .45s ease}
 .envelope.open .env-seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}
 .envelope.open .env-hint{opacity:0}
 
 .letter{margin-top:40px;text-align:left;overflow:hidden}
 .letter[hidden]{display:none}
 .letter-inner{
-  padding:30px 26px 34px;border-radius:22px;
+  padding:30px 26px 56px;border-radius:22px;
   border:1px solid rgba(216,180,254,.2);
   background:linear-gradient(170deg,rgba(247,241,255,.97),rgba(230,217,248,.95));
   color:#2a1046;
