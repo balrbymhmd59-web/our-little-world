@@ -103,7 +103,7 @@
   /* ---------- us, so far ---------- */
   (function () {
     var raw = (C.togetherSince || '').trim();
-    var start = raw ? new Date(raw + 'T00:00:00') : null;
+    var start = raw ? new Date(/T/.test(raw) ? raw : raw + 'T00:00:00') : null;
     if (!start || isNaN(start.getTime())) return;
     $('together').hidden = false;
 
@@ -123,7 +123,7 @@
       var s = Math.floor(ms / 1000) % 60;
       daysEl.textContent = d.toLocaleString('en-GB');
       labelEl.textContent = d === 1 ? 'day' : 'days';
-      clockEl.textContent = pad(h) + ' : ' + pad(m) + ' : ' + pad(s);
+      clockEl.textContent = pad(h) + 'h ' + pad(m) + 'm ' + pad(s) + 's';
     }
     tick();
     setInterval(tick, 1000);

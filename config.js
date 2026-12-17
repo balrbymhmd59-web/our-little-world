@@ -14,7 +14,7 @@ window.CONFIG = {
 
   // Optional: the day you two started, as "YYYY-MM-DD".
   // Leave "" and the "Us, so far" section stays hidden.
-  togetherSince: "",
+  togetherSince: "2026-09-17T05:58:00+02:00",
 
   // The line that changes every day.
   notes: [

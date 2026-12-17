@@ -244,11 +244,16 @@ main{position:relative;z-index:2}
 .counter{display:flex;flex-direction:column;align-items:center;gap:2px}
 .count{
   font-family:var(--serif);font-weight:300;font-size:clamp(3.4rem,17vw,5.4rem);line-height:1;
+  font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;
   background:linear-gradient(160deg,#fff 0%,#e9d5ff 45%,#c084fc 100%);
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
 }
 .count-label{font-size:.66rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-top:8px}
-.clock{margin-top:14px;font-size:.78rem;letter-spacing:.22em;color:#a48fc8;font-variant-numeric:tabular-nums}
+.clock{
+  margin-top:16px;font-size:.8rem;letter-spacing:.2em;color:#b6a3d6;
+  font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1;
+  min-height:1.4em;white-space:nowrap;
+}
 
 /* envelope + letter */
 .envelope{
