@@ -32,7 +32,7 @@ body{
   background:
     radial-gradient(120% 70% at 50% -10%, rgba(124,58,237,.38), transparent 62%),
     radial-gradient(80% 55% at 88% 12%, rgba(240,171,252,.10), transparent 60%),
-    radial-gradient(120% 80% at 12% 108%, rgba(20,83,45,.30), transparent 62%),
+    radial-gradient(120% 80% at 12% 108%, rgba(20,83,45,.18), transparent 62%),
     linear-gradient(180deg,#0a0512 0%,#0c0718 45%,#08040f 100%);
   background-attachment:fixed;
   overflow-x:hidden;
@@ -120,7 +120,7 @@ main{position:relative;z-index:2}
 /* moon */
 .moon{
   position:absolute;top:calc(env(safe-area-inset-top) + 46px);right:26px;
-  width:96px;height:96px;padding:0;border:0;background:none;cursor:pointer;
+  width:84px;height:84px;padding:0;border:0;background:none;cursor:pointer;
   -webkit-tap-highlight-color:transparent;
 }
 .moon-disc{
@@ -135,7 +135,7 @@ main{position:relative;z-index:2}
 }
 @keyframes breathe{0%,100%{transform:scale(1);opacity:.96}50%{transform:scale(1.035);opacity:1}}
 .moon-secret{
-  position:absolute;top:104px;right:0;width:190px;
+  position:absolute;top:92px;right:0;width:190px;
   font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--gold);
   text-align:right;opacity:0;transform:translateY(-6px);
   transition:opacity .7s ease, transform .7s ease;
@@ -151,7 +151,7 @@ main{position:relative;z-index:2}
   text-align:center;
 }
 .act-wide{max-width:640px}
-.act + .act{border-top:1px solid rgba(216,180,254,.07)}
+.act + .act{border-top:1px solid rgba(216,180,254,.055)}
 
 /* note */
 .today{
@@ -167,8 +167,8 @@ main{position:relative;z-index:2}
   text-wrap:balance;
 }
 .note::before{
-  content:"“";display:block;font-size:3.4rem;line-height:.4;color:rgba(216,180,254,.35);
-  margin-bottom:14px;font-family:var(--serif);
+  content:"";display:block;width:46px;height:1px;margin:0 auto 24px;
+  background:linear-gradient(90deg,transparent,rgba(240,217,168,.8),transparent);
 }
 .note.swap{animation:swapIn .55s ease both}
 @keyframes swapIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}

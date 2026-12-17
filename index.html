@@ -85,6 +85,15 @@
             <stop offset="0%" stop-color="#22103e"/>
             <stop offset="100%" stop-color="#100820"/>
           </linearGradient>
+          <radialGradient id="haloG" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f6e3b6" stop-opacity=".32"/>
+            <stop offset="45%" stop-color="#e9c46a" stop-opacity=".10"/>
+            <stop offset="100%" stop-color="#e9c46a" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="mistG" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#a855f7" stop-opacity=".16"/>
+          </linearGradient>
           <linearGradient id="moonG" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#fdf3da"/>
             <stop offset="100%" stop-color="#e8ca92"/>
@@ -126,14 +135,12 @@
 
         <!-- Corcovado -->
         <path d="M-20 306 C 60 300, 120 236, 186 186 C 214 164, 240 156, 262 172 C 292 194, 300 260, 340 306 Z" fill="url(#hillG)"/>
-        <!-- Christ the Redeemer -->
-        <g fill="#f0d9a8" opacity=".92">
-          <rect x="226" y="140" width="9" height="34" rx="3"/>
-          <rect x="196" y="150" width="69" height="8" rx="4"/>
-          <rect x="228" y="126" width="5" height="16" rx="2"/>
-        </g>
-        <g fill="#f0d9a8" opacity=".18">
-          <circle cx="230" cy="150" r="34"/>
+        <!-- Christ the Redeemer, small on the peak -->
+        <circle cx="230" cy="150" r="42" fill="url(#haloG)"/>
+        <g fill="#f7e6bb" opacity=".92">
+          <rect x="227.6" y="139" width="5" height="25" rx="2.5"/>
+          <rect x="214" y="143" width="32" height="4" rx="2"/>
+          <circle cx="230.1" cy="135.5" r="3.1"/>
         </g>
 
         <!-- Sugarloaf -->
@@ -141,6 +148,7 @@
         <path d="M470 306 C 500 288, 520 286, 540 296 C 500 300, 486 302, 470 306 Z" fill="#0f0820" opacity=".8"/>
 
         <!-- sea -->
+        <rect y="286" width="800" height="22" fill="url(#mistG)" opacity=".55"/>
         <rect y="300" width="800" height="130" fill="url(#seaG)"/>
         <g fill="#c4b5fd">
           <rect x="596" y="318" width="64" height="2" rx="1" opacity=".45"/>
