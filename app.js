@@ -3,9 +3,10 @@
   'use strict';
 
   var DEFAULTS = {
-    herName: 'My Love',
+    herName: 'Wajan',
     yourName: '',
     togetherSince: '',
+    herBirthday: '',
     notes: ['You are loved.'],
     reasons: ['Everything about you.'],
     letter: ['I love you.']
@@ -15,7 +16,7 @@
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- names ---------- */
-  var name = (C.herName || '').trim() || 'My Love';
+  var name = (C.herName || '').trim() || 'Wajan';
   $('herName').textContent = name;
   document.title = 'For ' + name;
   $('letterOpen').textContent = 'For ' + name + ',';
@@ -90,6 +91,14 @@
     rIndex = (rIndex + 1) % reasons.length;
     showReason(rIndex, true);
   });
+
+  /* ---------- her day ---------- */
+  (function () {
+    var bday = (C.herBirthday || '').trim();
+    if (!bday) return;
+    $('birthday').hidden = false;
+    $('bdayDate').textContent = bday;
+  })();
 
   /* ---------- us, so far ---------- */
   (function () {
@@ -184,12 +193,12 @@
         });
       }
       flies = [];
-      var fCount = Math.min(12, Math.round(w / 34));
+      var fCount = Math.min(10, Math.round(w / 42));
       for (var j = 0; j < fCount; j++) {
         flies.push({
           x: Math.random() * w,
           y: Math.random() * h,
-          r: Math.random() * 1.0 + 0.55,
+          r: Math.random() * 0.75 + 0.45,
           vx: (Math.random() - 0.5) * 0.16,
           vy: (Math.random() - 0.5) * 0.13,
           ph: Math.random() * Math.PI * 2,
@@ -218,13 +227,13 @@
         if (f.x > w + 20) f.x = -20;
         if (f.y < -20) f.y = h + 20;
         if (f.y > h + 20) f.y = -20;
-        var glow = 0.16 + Math.sin(t * f.sp + f.ph) * 0.13;
-        var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 4.2);
+        var glow = 0.11 + Math.sin(t * f.sp + f.ph) * 0.09;
+        var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 3.2);
         g.addColorStop(0, 'rgba(240,217,168,' + glow.toFixed(3) + ')');
         g.addColorStop(1, 'rgba(240,217,168,0)');
         ctx.fillStyle = g;
         ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r * 4.2, 0, Math.PI * 2);
+        ctx.arc(f.x, f.y, f.r * 3.2, 0, Math.PI * 2);
         ctx.fill();
         ctx.beginPath();
         ctx.arc(f.x, f.y, f.r * 0.55, 0, Math.PI * 2);

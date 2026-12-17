@@ -4,7 +4,10 @@
    ------------------------------------------------------------------ */
 window.CONFIG = {
   // Her name as it should appear in big letters on the first screen.
-  herName: "My Love",
+  herName: "Wajan",
+
+  // Her day, shown just as it is written here. Leave "" to hide that part.
+  herBirthday: "March 2",
 
   // Who the letter is signed by. Leave "" to sign it "always".
   yourName: "",
